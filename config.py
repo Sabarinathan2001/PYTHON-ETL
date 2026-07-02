@@ -1,0 +1,6 @@
+SERVER = "192.168.4.92,8181"
+DATABASE = "DBTraining"
+USERNAME = "DBTraining"
+PASSWORD = "Change@12345"
+DRIVER = "ODBC Driver 17 for SQL Server"
+API_URL = "https://jsonplaceholder.typicode.com/users"
